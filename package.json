@@ -8,7 +8,7 @@
   "types": "./dist/index.d.ts",
   "scripts": {
     "format": "prettier --write \"src/**/*.ts\"",
-    "build": "node initiate && tsup src/index.ts --format cjs,esm --dts",
+    "build": "tsup src/index.ts --format cjs,esm --dts",
     "lint": "tsc",
     "es-lint": "eslint . --ext .ts",
     "es-lint:fix": "eslint --fix . --ext .ts",
